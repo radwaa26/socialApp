@@ -1,0 +1,16 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.ZEB=_.x("rFNHyc",[_.fh,_.cp,_.dl,_.or]);
+}catch(e){_._DumpException(e)}
+try{
+_.t("rFNHyc");
+var vXB=new _.sp(158520),wXB=function(a,b){return _.qXB(b,a.THc,a.state)},xXB=function(a,b){a=_.M(_.P(),'<div class="'+_.J("ghcDPe")+'"><div class="'+_.J("hHbytd")+'">');b=_.M(_.O(_.M(_.P(),'<div class="'+_.J("u0wZ6e")+'">'),_.S9j(b,24)),"</div>");b=_.M(_.O(a,b),'</div><div class="'+_.J("ZcIEF")+'">');a='\u0646\u0646\u0635\u062d\u0643 \u0623\u064a\u0636\u064b\u0627 \u0628\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u064a \u064a\u062a\u0645 \u062d\u0641\u0638\u0647\u0627 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u0645\u062a\u0635\u0641\u062d.\u00a0<span jsaction="click:'+
+(_.J("Gsg9zb")+'" data-ved=""'+_.yg("Dnz1jb",[],"data-ved")+_.xg(new _.I(vXB),!1)+'><a class="')+(_.J("wYHwUe")+'" href="https://support.google.com/accounts/answer/465#other-places&zippy=a%2Cdelete-browser-activity" target="_blank">\u0627\u0644\u0627\u0637\u0651\u0644\u0627\u0639 \u0639\u0644\u0649 \u0643\u064a\u0641\u064a\u0629 \u0625\u062c\u0631\u0627\u0621 \u0630\u0644\u0643</a></span>');_.O(b,a);_.M(b,"</div></div>");return b},yXB=function(a){return _.Gn(()=>{const b=_.$D(new _.VD,_.WD(a));_.Sf(document,
+"ZUAQIc",{It:b})})},zXB=function(a,b){const c=a.Ha("itaskb");c.empty();const d=a.Rd.Gf(()=>a.Lc.Gd(wXB,{state:b,THc:a.THc}),{Ye:_.Kg(c.el(),3)});c.append(d)},AXB=function(a){const b=a.Ha("MV7cDd"),c=a.Rd.Gf(()=>a.Lc.Gd(xXB),{Ye:_.Kg(b.el(),3)});b.append(c);a.Aa=!0},BXB=function(a,b){const c=a.Ha("rQmgr").el();c&&a.Ub.logEvent({ze:_.Ig(c,b)})},CXB=function(a,b){a.state=b;zXB(a,b);a.Aa||b===1||AXB(a);BXB(a,1)},EXB=function(a){_.y(function*(){CXB(a,4);try{yield DXB(a),CXB(a,5)}catch(b){CXB(a,6)}})},
+DXB=function(a){return _.y(function*(){const b=_.m6s();yield a.Ld.Fc(_.o6s.getInstance(b))})},FXB=class extends _.ng{static Sa(){return{Hc:{Lc:_.cq},service:{Fe:_.Kr,Dc:_.Wu,qe:_.av}}}constructor(a){super(a.Oa);this.state=1;this.Aa=!1;this.Ba=yXB(158818);this.Ea=yXB(158520);this.Lc=a.Hc.Lc;this.Ld=a.service.Fe;this.Ub=a.service.Dc;this.Rd=a.service.qe;this.THc=_.Wg(this.getData("kulima"),!1);this.logger=null}getState(){return this.state}Da(a){this.Ub.logEvent({ze:_.Ig(a.rb.el(),3)});this.Ea()}Ca(){BXB(this,
+3);var a=this.getState();switch(a){case 1:case 5:case 3:case 6:CXB(this,2);this.Ba();a=this.getData("lqdct").Lb()?5E3:3E3;this.oa=setTimeout(()=>{EXB(this);this.oa=void 0},a);break;case 2:clearTimeout(this.oa);this.oa=void 0;CXB(this,3);break;case 4:break;case 0:break;default:_.Va(a,"Unhandled enum case")}}};FXB.prototype.$wa$vuShse=function(){return this.Ca};FXB.prototype.$wa$Gsg9zb=function(){return this.Da};FXB.prototype.$wa$XiN8De=function(){return this.getState};_.gs(_.ZEB,FXB);
+
+_.v();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.
